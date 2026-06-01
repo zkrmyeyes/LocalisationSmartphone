@@ -210,13 +210,8 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
 ## 🎬 Démo
 
-> **Comment ajouter votre vidéo :**
-> 1. GitHub → onglet **Issues** → **New Issue**
-> 2. Glisser-déposer la vidéo dans la zone de texte
-> 3. Copier le lien généré (`https://github.com/user-attachments/assets/...`)
-> 4. Coller ci-dessous et fermer l'issue **sans la soumettre**
 
-https://github.com/user-attachments/assets/REMPLACER-PAR-VOTRE-LIEN-ICI
+https://github.com/user-attachments/assets/cbc9ed98-661e-44d7-b566-dc742d52c841
 
 ---
 
