@@ -1,0 +1,2 @@
+-keep class com.example.localisation.** { *; }
+-keep class com.android.volley.** { *; }
